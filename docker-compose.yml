@@ -1,0 +1,8 @@
+services:
+  appi:
+    image: calidad_aire_api
+    build: 
+      context: .
+    restart: always
+    ports:
+      - "8080:8080"
